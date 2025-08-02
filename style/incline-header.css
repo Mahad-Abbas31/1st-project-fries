@@ -1,0 +1,69 @@
+/* Styling Incline Header */
+
+.incline-header{
+    position: relative;
+    height: 400px;
+    overflow: hidden;
+}
+
+.incline-header > .incline-header-bg{
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: 100%;
+    mask-repeat: no-repeat;
+    filter: brightness(0.6);
+    width: 100vw;
+    transform-origin: top left;
+    transform: skewY(-6deg);
+}
+
+.incline-header > .incline-header-wrapper{
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    width: 100vw;
+}
+
+.incline-header > .incline-header-wrapper > .incline-header-content{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 1000px;
+}
+
+.incline-header > .incline-header-wrapper > .incline-header-content > .incline-header-heading{
+    background-color: #cea135;
+    color: #11122b;
+    width: 150px;
+    border-bottom-left-radius: 2px;
+    border-bottom-right-radius: 2px;
+    padding: 1px 20px;
+    margin-left: 20px;
+
+}
+
+.incline-header > .incline-header-wrapper > .incline-header-content > .incline-header-heading-menu{
+    background-color: #cea135;
+    color: #11122b;
+    width: 100px;
+    border-bottom-left-radius: 2px;
+    border-bottom-right-radius: 2px;
+    padding: 1px 30px;
+    margin-left: 20px;
+}
+
+.incline-header > .incline-header-wrapper > .incline-header-content > .incline-header-heading-contact{
+    background-color: #cea135;
+    color: #11122b;
+    width: 100px;
+    border-bottom-left-radius: 2px;
+    border-bottom-right-radius: 2px;
+    padding: 1px 45px 1px 30px;
+    margin-left: 20px;
+}
+

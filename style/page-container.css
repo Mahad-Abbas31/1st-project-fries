@@ -1,0 +1,23 @@
+/* Page Container */
+
+.page-container {
+    display: flex;
+    justify-content: center;
+}
+
+.page-container > .content-wrapper{
+    width: 1000px;
+}
+
+
+.page-container > .content-wrapper > #chef{
+    border: 2px solid #cea135;
+    margin: 30px 30px 19px 0px;
+    float: left;
+    width: 350px;
+}
+
+.page-container > .content-wrapper > p{
+    letter-spacing: 1px;
+    line-height: 35px;
+}

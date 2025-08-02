@@ -1,0 +1,72 @@
+.form > .form-group { 
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.form input{
+    font-family: inherit;
+    color: inherit;
+    font-size: 1.5rem;
+    width: 80%;
+    padding: 1.5rem 2rem;
+    border: none;
+    border-bottom: 3px solid #11122b;
+    border-radius: 2px;
+    display: block;
+    transition: all 0.3s;
+    outline: none;
+}
+
+.form textarea{
+    font-family: inherit;
+    color: inherit;
+    font-size: 1.5rem;
+    width: 80%;
+    height: 250px;
+    margin-top: 20px;
+    padding: 1.5rem 2rem;
+    border: 3px solid #11122b;
+    border-radius: 3px;
+    transition: all 0.5s;
+}
+
+.form > .form-group > label{
+    color: #cea135;
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-top: 0.7rem;
+    margin-left: 2rem;
+    display: block;
+    visibility: hidden;
+    opacity: 0;
+    transition: 0.5s;
+}
+
+.form input::-webkit-input-placeholder, .form textarea::-webkit-input-placeholder{
+    color: #11122b;
+
+}
+
+.form input:focus::-webkit-input-placeholder, .form textarea:focus::-webkit-input-placeholder{
+    color: transparent;
+}
+
+/* Transitions */
+.form input:focus{
+    border-bottom: 3px solid #cea135;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 1rem 2rem;
+    outline: none;
+}
+
+.form textarea:focus{
+    border: 3px solid #cea135;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 1rem 2rem;
+    outline: none;
+}
+
+.form input:focus + label, .form textarea:focus + label{
+    visibility: visible;
+    opacity: 1;
+    transform: translateY(1rem);
+}
+

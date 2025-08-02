@@ -1,0 +1,67 @@
+
+/* Styling Footer */
+.footer{
+    font-family: "Ubuntu Condensed", sans-serif;
+    background-color: #11122b;
+    color: rgb(229, 228, 228);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 450px;
+    border-top: -4px;
+}
+
+.footer > .footer-logo a > img{
+    width: 190px;
+    height: 100%;
+    opacity: 0.3;
+    transition: 0.5s;
+}
+
+.footer > .footer-logo a > img:hover{
+    opacity: 0.5;
+}
+
+.footer > .footer-time-wrapper span{
+    margin-left: 10px;
+    margin-right: 10px;
+    font-size: 1em;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.footer > .footer-time-wrapper .footer-time{
+    font-size: 0.8em;
+    color: #cea135;
+}
+
+.footer > .links_wrapper{
+    margin-bottom: 40px;
+    margin-top: 40px;
+    width: 400px;
+}
+
+.footer > .social-media-icons-wrapper{
+    margin-bottom: 40px;
+    margin-top: 20px;
+    width: 400px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.footer > .social-media-icons-wrapper a{
+    color: rgb(229, 228, 228);
+    font-size: 1.5em;
+    transition: 0.5s;
+}
+
+.footer > .social-media-icons-wrapper a:hover{
+    color: #cea135;
+}
+
+.footer > .copyright-wrapper{
+    color: #858585;
+    font-size: 0.8em;
+    margin-bottom: 30px;
+}

@@ -1,0 +1,81 @@
+/* Hero-section Styling */
+.hero-section{
+    background-image: url(../images/Homemade-French-Fries_8.jpg);
+    padding: 100px;
+    height: 200px;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.hero-section > .top-heading{
+    background-color: #11122b;
+    color: rgb(229, 228, 228);
+    width: 290px;
+    border-radius: 2px;
+    padding: 1px 20px;
+}
+
+.hero-section > .bottom-heading{
+    background-color: #cea135;
+    color: #11122b;
+    width: 150px;
+    border-radius: 2px;
+    margin-top: 15px;
+    padding: 1px 20px;
+}
+
+/* Featured Section Styling */
+.featured-section{
+    background-image: url(../images/fries-multiply-bg.jpg);
+    background-color: #cea135;
+    color: #111221;
+    border-top: 10px solid white;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Ubuntu Condensed", sans-serif;
+    box-shadow: inset 0px -30px 50px -12px rgba(0, 0, 0, 0.58);
+}
+
+.featured-section > .columns-wrapper{
+    width: 1000px;
+    justify-content: center;
+    display: flex;
+}
+
+.featured-section > .columns-wrapper > .column{
+    text-align: center;
+    padding: 20px;
+    margin: 40px;
+    border-bottom: 10px solid transparent;
+    transition: 0.7s;
+    border-radius: 10px;
+}
+
+.featured-section > .columns-wrapper > .column:hover{
+    border-bottom: 10px solid #11122b;
+}
+
+.featured-section > .columns-wrapper > .column :nth-child(1){
+    font-size: 3rem;
+}
+
+.featured-section > .columns-wrapper > .column :nth-child(2){
+    height: 50px;
+    font-size: 1.5rem;
+    font-weight: 900;
+    transition: 0.7s;
+}
+
+.featured-section > .columns-wrapper > .column :nth-child(2):hover{
+    letter-spacing: 1px;
+}
+
+.featured-section > .columns-wrapper > .column :nth-child(3){
+    letter-spacing: 2px;
+}
+
+

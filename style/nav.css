@@ -1,0 +1,119 @@
+/* Common NavBar Styles */
+.nav-wrapper{
+    background-color: #11122b;
+    height: 190px;
+    color: rgb(189, 189, 189);
+    /* flex-box container */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 100px;
+}
+
+/* Left Column */
+
+.nav-wrapper > .left-column-wrapper{
+    display: flex;
+    align-items: center;
+}
+
+.nav-wrapper > .left-column-wrapper > .icon_wrapper{
+    padding-right: 15px;
+}
+
+.nav-wrapper > .left-column-wrapper > .icon_wrapper i{
+    font-size: 2em;
+}
+
+.nav-wrapper > .left-column-wrapper > .time-wrapper {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-gap: 10px;
+}
+
+.nav-wrapper > .left-column-wrapper > .time-wrapper > .time{
+    font-family: "Ubuntu Condensed", sans-serif;
+    color: #858585;
+    font-size: 0.8em;
+}
+
+/* Central Column */
+
+.nav-wrapper > .central-column-wrapper{
+    display: grid;
+    grid: 1fr;
+    grid-gap: 43px;
+    width: 500px;
+}
+
+.nav-wrapper > .central-column-wrapper > .nav-logo {
+    display: flex;
+    justify-content: center;
+}
+
+.nav-wrapper > .central-column-wrapper > .nav-logo img{
+    width: 170px;
+    height: 100%;
+}
+
+.links_wrapper{
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+}
+
+.links_wrapper > .nav-links{
+    width: 70px;
+    text-align: center;
+}
+
+.links_wrapper > .nav-links a{
+    font-family: "Ubuntu Condensed", sans-serif;
+    color: rgb(198, 198, 198);
+    text-decoration: none;
+    transition: 0.5s;
+}
+
+.links_wrapper > .nav-links a:hover{
+    color: #cea135;
+    letter-spacing: 2px;
+}
+
+/* Right Column */
+
+.nav-wrapper > .right-column-wrapper {
+    display: flex;
+    align-items: center;
+}
+
+.nav-wrapper > .right-column-wrapper > .address-wrapper{
+    text-align: right;
+    font-family: "Ubuntu Condensed", sans-serif;
+}
+
+.nav-wrapper > .right-column-wrapper > .address-wrapper a{
+    font-family: "Ubuntu Condensed", sans-serif;
+    font-size: 0.9em;
+    text-decoration: none;
+    color: #858585;
+    transition: 0.5s;
+}
+
+.nav-wrapper > .right-column-wrapper > .address-wrapper a:hover{
+    font-family: "Ubuntu Condensed", sans-serif;
+    color: #cea135;
+}
+
+.nav-wrapper > .right-column-wrapper > .loc-wrapper {
+    font-size: 2em;
+    margin-left: 15px;
+}
+
+.nav-wrapper > .right-column-wrapper > .loc-wrapper a{
+    color: #858585;
+    transition: 0.5s;
+}
+
+    .nav-wrapper > .right-column-wrapper > .loc-wrapper a:hover{
+        color: #cea135;
+}

@@ -1,0 +1,102 @@
+/* media queries */
+@media (max-width:700px) {
+    .nav-wrapper{
+        flex-direction: column;
+        height: 100%;
+    }
+
+    .nav-wrapper > .left-column-wrapper{
+        order: 2;
+        margin-top: 10px;
+        margin-bottom: 10px;
+    }
+
+    .nav-wrapper > .central-column-wrapper{
+        order: 1;
+        width: 100%;
+    }
+
+    .nav-wrapper > .right-column-wrapper{
+        order: 3;
+        margin-top: 15px;
+        flex-direction: row-reverse;
+    }
+
+    .links_wrapper{
+        flex-direction: column;
+        margin-bottom: 20px;
+        margin-top: -30px;
+    }
+    
+    .links_wrapper > .nav-links{
+        width: 100%;
+        margin-top: 10px;
+        margin-bottom: 10px;
+        font-size: 1.25rem;
+    }
+
+    .hero-section{
+        padding: 50px 10px;
+    }
+
+    .featured-section{
+        height: 100%;
+    }
+    
+    .featured-section > .columns-wrapper{
+        flex-direction: column;
+        height: 100%;
+    }
+
+    .footer{
+        height: 100%;
+    }
+    
+    .incline-header > .incline-header-wrapper > .incline-header-content{
+        flex-direction: column;
+    }
+
+    .incline-header > .incline-header-wrapper > .incline-header-content > .links_wrapper{
+        margin-top: 30px;
+    }
+
+    .page-container{
+        margin-top: 30px;
+        padding-left: 40px;
+        padding-right: 10px;
+    }
+
+    .page-container > .content-wrapper p{
+        margin-top: 30px;
+        padding-right: 40px;
+    }
+
+    .squares-container > .squares > .square{
+        flex-direction: column;
+        grid-template-columns: 1fr;
+    }
+
+    .squares-container > .squares > .square >.square-text-wrapper{
+        order: 1 !important;
+    }
+
+    .squares-container > .squares > .square >.square-image-wrapper{
+        order: 2 !important;
+    }
+
+    .page-container > .contact-grid-wrapper{
+        width: 100%;
+        grid-template-columns: 1fr;
+        grid-gap: 10px;
+        padding-right: 50px;
+    }
+    
+    .page-container > .contact-grid-wrapper > .form input{
+        padding: 0.7em 0em !important;
+    }
+
+    .page-container > .contact-grid-wrapper > .form textarea{
+        padding: 0.7em 0.5em !important;
+    }
+    
+}

@@ -1,0 +1,49 @@
+/* Square Styles */
+
+.squares-container{
+    display: flex;
+    justify-content: center;
+}
+
+.squares-container > .squares{
+    width: 1000px;
+}
+
+.squares-container > .squares > .square{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    
+}
+
+.squares-container > .squares > .square > .square-image-wrapper img{
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    margin-top: -4px;
+}
+
+.square > .square-text-wrapper{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 42px;
+}
+
+.square > .square-text-wrapper h1{
+    border-bottom: 1px solid #cea135;
+    color: #cea135;
+    text-decoration: none;
+}
+
+.square > .square-text-wrapper a {
+    text-decoration: none;
+}
+
+.square > .square-text-wrapper ul{
+    font-size: 1.2em;
+    line-height: 35px;
+    letter-spacing: 1px;
+    color: #11122b;
+    text-transform: uppercase;
+}
